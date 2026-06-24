@@ -1,0 +1,5 @@
+/Volumes/Work/Project 2 /Geometry_Dash_Sale/.utmp/RelWithDebInfo/3l6j2714/arm64-v8a/CMakeFiles/edit_cache.dir
+/Volumes/Work/Project 2 /Geometry_Dash_Sale/.utmp/RelWithDebInfo/3l6j2714/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Volumes/Work/Project 2 /Geometry_Dash_Sale/.utmp/RelWithDebInfo/3l6j2714/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+/Volumes/Work/Project 2 /Geometry_Dash_Sale/.utmp/RelWithDebInfo/3l6j2714/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+/Volumes/Work/Project 2 /Geometry_Dash_Sale/.utmp/RelWithDebInfo/3l6j2714/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir
